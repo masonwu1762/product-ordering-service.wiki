@@ -6,7 +6,9 @@
 
 * 安裝Git for Windows
 
-  請到下方連結下載安裝檔，在安裝的過程中如果遇到下列畫面，請選第二項：Run Git from the Windows Command Prompt，其他的畫面都按下一步採用預設安裝.
+  請到下方連結下載安裝檔，在安裝的過程中如果遇到下列畫面，
+  請選第二項：Run Git from the Windows Command Prompt，
+  其他的畫面都按下一步採用預設安裝.
 
 * Clone專案source code
 
