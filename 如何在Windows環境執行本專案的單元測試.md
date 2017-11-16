@@ -1,5 +1,7 @@
 ## 如何在Windows環境執行本專案的單元測試
 
+* 安裝JDK
+
 * 安裝Eclipse
 
 * 在Eclipse安裝 Eclemma plugin
