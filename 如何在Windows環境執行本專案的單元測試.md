@@ -6,7 +6,11 @@
 
 * 安裝Git for Windows
 
-  請到下方連結下載安裝檔，在安裝的過程中如果遇到下列畫面，
+  請到下方連結下載安裝檔，
+
+  https://git-scm.com/download/win
+
+  在安裝的過程中如果遇到下列畫面，
 
   請選第二項：Run Git from the Windows Command Prompt，
 
